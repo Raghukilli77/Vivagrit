@@ -1,0 +1,112 @@
+:root {
+  --primary: #4F46E5;
+  --accent: #F59E0B;
+  --success: #15803D;
+  --danger: #DC2626;
+  --bg: #F8FAFC;
+  --text: #0F172A;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 1.5rem 2.5rem;
+  background: radial-gradient(circle at top right, rgba(79, 70, 229, 0.08), transparent 45%),
+              radial-gradient(circle at bottom left, rgba(245, 158, 11, 0.08), transparent 45%);
+}
+
+
+.hero {
+  max-width: 720px;
+  width: 100%;
+  text-align: center;
+  padding: 3.5rem 2.5rem;
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.05),
+              0 8px 10px -6px rgba(15, 23, 42, 0.03);
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  background: linear-gradient(135deg, var(--primary) 0%, #312E81 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.75rem;
+}
+
+.hero h6 {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+  background-color: rgba(245, 158, 11, 0.12);
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 1.25rem;
+}
+
+.hero p {
+  font-size: clamp(1.05rem, 2.5vw, 1.25rem);
+  color: #475569;
+  max-width: 520px;
+  margin: 0 auto;
+  font-weight: 450;
+}
+
+
+/* Main Assessments Section */
+#main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 1.5rem 4.5rem;
+}
+
+.mainblock {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.mainblock > * {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.04),
+              0 2px 4px -2px rgba(15, 23, 42, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.mainblock > *:hover {
+  transform: translateY(-4px);
+  border-color: rgba(79, 70, 229, 0.35);
+  box-shadow: 0 12px 20px -5px rgba(79, 70, 229, 0.12),
+              0 4px 6px -2px rgba(15, 23, 42, 0.04);
+}
