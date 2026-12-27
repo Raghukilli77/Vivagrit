@@ -1,0 +1,88 @@
+/* Wrapper */
+#assessmentcount {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* AssessmentCount Card */
+div:has(> div > h5) {
+  width: 100%;          /* <-- This stops it from shrinking */
+  max-width: 480px;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  color: var(--text);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.04),
+              0 2px 4px -2px rgba(15, 23, 42, 0.03);
+}
+
+div:has(> div > h5) > h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--text);
+  margin-bottom: 0.25rem;
+}
+
+div:has(> div > h5) > p {
+  font-size: 0.9rem;
+  color: #475569;
+  margin-bottom: 1.25rem;
+  text-transform: capitalize;
+}
+
+/* Completed & Remaining side-by-side */
+div:has(> div > h5) > div {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.35rem 1rem;
+  background-color: var(--bg);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 12px;
+  padding: 0.875rem 1rem;
+  margin-bottom: 1.25rem;
+}
+
+div:has(> div > h5) > div > p {
+  grid-row: 1;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748B;
+  text-transform: capitalize;
+}
+
+div:has(> div > h5) > div > h5 {
+  grid-row: 2;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* Button */
+div:has(> div > h5) > button {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  background-color: var(--primary);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+div:has(> div > h5) > button:hover {
+  background-color: #4338CA;
+}
+
+div:has(> div > h5) > button:active {
+  transform: scale(0.98);
+}

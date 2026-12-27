@@ -1,7 +1,8 @@
-import { useState } from 'react'
 import './App.css'
 import AssessmentCard from './components/AssessmentCard'
 import assessments from './data/assessements'
+import AssessmentCount from './components/AssessmentCountCard'
+
 
 function App() {
 
@@ -13,6 +14,9 @@ function App() {
           <h6>Prepare. Practice. Prove.</h6>
           <p>Smart Interview Preparation & Assessment Platform</p>
         </div>  
+      </section>
+      <section id="assessmentcount">
+        <AssessmentCount />
       </section>
       <section id="main">
         <div className="mainblock">
