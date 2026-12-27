@@ -77,36 +77,3 @@ body {
 }
 
 
-/* Main Assessments Section */
-#main {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 1.5rem 1.5rem 4.5rem;
-}
-
-.mainblock {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 1.5rem;
-  align-items: stretch;
-}
-
-.mainblock > * {
-  background-color: #FFFFFF;
-  border-radius: 16px;
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  padding: 1.5rem;
-  box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.04),
-              0 2px 4px -2px rgba(15, 23, 42, 0.03);
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.mainblock > *:hover {
-  transform: translateY(-4px);
-  border-color: rgba(79, 70, 229, 0.35);
-  box-shadow: 0 12px 20px -5px rgba(79, 70, 229, 0.12),
-              0 4px 6px -2px rgba(15, 23, 42, 0.04);
-}

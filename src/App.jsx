@@ -1,6 +1,5 @@
 import './App.css'
 import AssessmentCard from './components/AssessmentCard'
-import assessments from './data/assessements'
 import AssessmentCount from './components/AssessmentCountCard'
 
 
@@ -19,11 +18,7 @@ function App() {
         <AssessmentCount />
       </section>
       <section id="main">
-        <div className="mainblock">
-            {assessments.map((obj) => (
-              <AssessmentCard key={obj.id} item={obj} />
-            ))}
-      </div>
+        <AssessmentCard />
       </section>
 
      
