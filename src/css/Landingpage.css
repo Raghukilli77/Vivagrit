@@ -1,0 +1,356 @@
+.landingpage {
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+/* Slim Header / Navbar */
+.landingheader {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  height: 60px;
+  width: 100%;
+  padding: 0 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+}
+
+.hero {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "title actions"
+    "subtitle actions";
+  align-items: center;
+  column-gap: 1rem;
+  row-gap: 0.1rem;
+}
+
+.landing-title {
+  grid-area: title;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--primary);
+  line-height: 1.1;
+  margin: 0;
+}
+
+.landing-subtitle {
+  grid-area: subtitle;
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: #64748b;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.hero > div {
+  grid-area: actions;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+/* Shared Button Base */
+.btn {
+  padding: 0.85rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+/* Header Buttons */
+.btn.login,
+.btn.signup {
+  padding: 0.42rem 0.95rem;
+  font-size: 0.85rem;
+}
+
+.btn.login {
+  background-color: transparent;
+  color: var(--text);
+  border-color: #cbd5e1;
+}
+
+.btn.login:hover {
+  background-color: #f1f5f9;
+}
+
+.btn.signup {
+  background-color: var(--primary);
+  color: #ffffff;
+}
+
+.btn.signup:hover {
+  background-color: #4338ca;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+}
+
+/* Main Content */
+.landingcontent {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 2rem 4rem;
+}
+
+/* Introduction Section */
+#introduction {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  grid-template-areas:
+    "intro chart"
+    "buttons chart";
+  gap: 1.5rem 3rem;
+  align-items: center;
+  padding: 4.5rem 0 4rem;
+}
+
+.introduction1 {
+  grid-area: intro;
+}
+
+.introduction1 p:first-child {
+  display: inline-block;
+  background-color: #eef2ff;
+  color: #4338ca;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 1.25rem;
+}
+
+.landing-quote {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.25rem;
+}
+
+.introduction1 p:last-child {
+  font-size: 1.1rem;
+  color: #475569;
+  max-width: 520px;
+}
+
+.landingbuttons {
+  grid-area: buttons;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--text);
+}
+
+.btn-primary:hover {
+  background-color: #d97706;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: var(--text);
+  border-color: #cbd5e1;
+}
+
+.btn-secondary:hover {
+  background-color: #f1f5f9;
+}
+
+.examplechart {
+  grid-area: chart;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+  min-height: 240px;
+}
+
+.examplechart p {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* How It Works & Choose Company */
+#howitworks,
+#ChooseCompany {
+  padding: 3.5rem 0;
+  border-top: 1px solid #e2e8f0;
+}
+
+.how-it-works h2,
+.choose-company h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+
+.how-it-works > p,
+.choose-company > p {
+  color: #64748b;
+  margin-bottom: 2rem;
+}
+
+.how-it-works-cards,
+.company-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.how-it-works-card,
+.company-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.75rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.how-it-works-card:hover,
+.company-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+  border-color: #c7d2fe;
+}
+
+.how-it-works-card h3,
+.company-card h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.how-it-works-card p,
+.company-card p {
+  font-size: 0.95rem;
+  color: #475569;
+  margin-bottom: 0.4rem;
+}
+
+.how-it-works-cards {
+  counter-reset: step-counter;
+}
+
+.how-it-works-card::before {
+  counter-increment: step-counter;
+  content: counter(step-counter);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background-color: #eef2ff;
+  color: #4338ca;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--text);
+  color: #ffffff;
+  padding: 2.5rem 2rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "heading button"
+    "copyright button";
+  align-items: center;
+  gap: 0.35rem 2rem;
+}
+
+.footer h2 {
+  grid-area: heading;
+  font-size: 1.75rem;
+  font-weight: 800;
+}
+
+.footer p {
+  grid-area: copyright;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.btn.getstarted {
+  grid-area: button;
+  background-color: var(--accent);
+  color: var(--text);
+  padding: 0.75rem 1.5rem;
+  font-weight: 700;
+}
+
+.btn.getstarted:hover {
+  background-color: #d97706;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  #introduction {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "intro"
+      "buttons"
+      "chart";
+    padding: 3rem 0;
+  }
+
+  .landing-quote {
+    font-size: 2.5rem;
+  }
+
+  .how-it-works-cards,
+  .company-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .landingheader {
+    height: auto;
+    padding: 0.65rem 1.25rem;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "title"
+      "subtitle"
+      "actions";
+    row-gap: 0.4rem;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "heading"
+      "copyright"
+      "button";
+    text-align: center;
+    justify-items: center;
+    row-gap: 0.75rem;
+  }
+}
