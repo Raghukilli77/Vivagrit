@@ -1,19 +1,23 @@
 import'../css/Landingpage.css';
 // import companytypes from '../data/companytypes';
 import {companytypes, howitworksdata} from '../data/companytypes';
-
+import ChartComponent from '../components/ChartComponentcard'
+import vivagritIcon from '../assets/vivagrit-icon.svg';
+import vivagritLogo from '../assets/vivagrit-logo.svg';
 
 export default function Landingpage() {
     return (
         <div className="landingpage">
             <div className="landingheader">
-                <div className="hero">
-                <h1 className="landing-title">Vivagrit</h1>
-                <h6 className="landing-subtitle">Prepare. Practice. Prove.</h6>
-                <div>
+                <div className="landing-header-inner">
+                   <div className="brand-group">
+                        <img src={vivagritIcon} alt="Vivagrit icon" className="landing-logo" />
+                        <h1 className="landing-title">Vivagrit</h1>
+                    </div>
+                    <div>
                     <button className="btn login">Log in</button>
                     <button className="btn signup">Sign up</button>
-                </div>
+                    </div>
                 </div>
             </div>
             <div className="landingcontent">
@@ -30,7 +34,7 @@ export default function Landingpage() {
 
                     <div className="examplechart">
                         <p>Example Chart</p>
-                        // Add your chart component or image here
+                        <ChartComponent />
                     </div>
                 </section>
                 <section id="howitworks">
@@ -64,9 +68,12 @@ export default function Landingpage() {
                     </div>
                 </section>
             </div>
-            <div className="footer">
-                <h2>Crack every round.</h2>
-                <p>&copy; 2026 Vivagrit. All rights reserved.</p>
+           <div className="footer">
+                <div className="footer-brand">
+                    <img src={vivagritLogo} alt="Vivagrit logo" className="footer-logo" />
+                    <h2>Crack every round.</h2>
+                    <p>&copy; 2026 Vivagrit. All rights reserved.</p>
+                </div>
                 <button className="btn getstarted">Get Started</button>
             </div>
         </div>

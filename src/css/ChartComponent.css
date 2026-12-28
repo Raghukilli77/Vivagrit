@@ -1,0 +1,125 @@
+.readiness-card {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 2rem 2.25rem 1.5rem;
+  box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.12);
+  text-align: left;
+}
+
+.readiness-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+.readiness-header h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.readiness-badge {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #475569;
+  background: #f1f5f9;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+}
+
+.readiness-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.metric-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.45rem;
+  font-size: 1rem;
+}
+
+.metric-name {
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.metric-value {
+  color: #0f172a;
+  font-weight: 800;
+}
+
+.metric-track {
+  width: 100%;
+  height: 12px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.metric-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.4s ease;
+}
+
+.metric-fill.fill-good {
+  background-color: #15803d;
+}
+
+.metric-fill.fill-low {
+  background-color: #dc2626;
+}
+
+.weak-area-box {
+  background: #fef9c3;
+  color: #0f172a;
+  border: 1px solid #fde047;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  font-size: 1rem;
+  animation: fadeSlideIn 0.45s ease;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.readiness-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.readiness-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: none;
+  background: #cbd5e1;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  padding: 0;
+}
+
+.readiness-dot.active {
+  width: 24px;
+  background: #3730a3;
+}
