@@ -1,0 +1,131 @@
+// src/data/dashboardData.js
+
+// 1. Dashboard Home (matches "2. Choose your interview")
+export const interviewTracks = [
+  {
+    id: 'service-based',
+    title: 'Service-based',
+    rounds: [
+      'Round 1: Aptitude',
+      'Round 2: Coding basics',
+      'Round 3: HR',
+    ],
+    duration: '45 mins',
+    difficulty: 'Beginner – Intermediate',
+    ctaLabel: 'Start interview',
+  },
+  {
+    id: 'product-based',
+    title: 'Product-based',
+    rounds: [
+      'Round 1: DSA',
+      'Round 2: Code comprehension',
+      'Round 3: HR',
+    ],
+    duration: '60 mins',
+    difficulty: 'Intermediate – Hard',
+    ctaLabel: 'Start interview',
+  },
+  {
+    id: 'startup',
+    title: 'Startup',
+    rounds: [
+      'Round 1: Debugging',
+      'Round 2: Project discussion',
+      'Round 3: HR',
+    ],
+    duration: '50 mins',
+    difficulty: 'Practical / Full-Stack',
+    ctaLabel: 'Start interview',
+  },
+];
+
+// 2. Assessments Data (for the Assessments / My Report tab)
+export const assessmentsData = [
+  {
+    id: 1,
+    title: 'Aptitude & Logical Reasoning',
+    track: 'Service-based',
+    topic: 'Quantitative & Patterns',
+    questions: 15,
+    duration: '20 mins',
+    difficulty: 'Easy',
+    status: 'Completed',
+    score: '12 / 15',
+    percentage: 80,
+    date: 'Jan 2, 2027',
+  },
+  {
+    id: 2,
+    title: 'Arrays, Strings & Hashmaps',
+    track: 'Product-based',
+    topic: 'DSA',
+    questions: 10,
+    duration: '30 mins',
+    difficulty: 'Medium',
+    status: 'Completed',
+    score: '7 / 10',
+    percentage: 70,
+    date: 'Jan 1, 2027',
+  },
+  {
+    id: 3,
+    title: 'DBMS Joins & Normalization',
+    track: 'Service-based',
+    topic: 'Core CS',
+    questions: 10,
+    duration: '15 mins',
+    difficulty: 'Easy',
+    status: 'Needs Retry',
+    score: '4 / 10',
+    percentage: 40,
+    date: 'Dec 30, 2026',
+  },
+  {
+    id: 4,
+    title: 'React & REST API Debugging',
+    track: 'Startup',
+    topic: 'Web Development',
+    questions: 8,
+    duration: '25 mins',
+    difficulty: 'Medium',
+    status: 'Available',
+    score: '—',
+    percentage: null,
+    date: null,
+  },
+  {
+    id: 5,
+    title: 'HR & Behavioral Mock',
+    track: 'All Tracks',
+    topic: 'Communication',
+    questions: 6,
+    duration: '15 mins',
+    difficulty: 'Easy',
+    status: 'Available',
+    score: '—',
+    percentage: null,
+    date: null,
+  },
+];
+
+// 3. Profile Data
+export const profileData = {
+  name: 'Raghu Killi',
+  firstName: 'Raghu',
+  role: 'B.Tech CSE · 3rd Year',
+  college: 'Aditya College of Engineering and Technology',
+  targetRole: 'Full-Stack Web Developer & AI Product Engineer',
+  targetTrack: 'Product-based',
+  email: 'raghu@example.com',
+  github: 'github.com/Raghukilli77',
+  leetcode: 'leetcode.com/u/Raghu_roy',
+  stats: {
+    interviewsCompleted: 3,
+    averageScore: 63,
+    strongestArea: 'Aptitude (80%)',
+    weakestArea: 'DBMS Joins (40%)',
+    currentStreak: '4 days',
+  },
+  skills: ['C++', 'Java', 'JavaScript', 'React', 'Spring Boot', 'SQL'],
+};

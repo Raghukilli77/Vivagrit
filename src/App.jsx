@@ -1,8 +1,17 @@
 import './App.css'
-import Landingpage from './pages/Landingpage'
+
+import Dashboard from './layouts/Dashboard'
+import LandingPage from './layouts/Landingpage'
+
 
 function App() {
-  return <Landingpage />
+  return (
+    <Dashboard />
+
+  )
 }
+
+
+
 
 export default App
